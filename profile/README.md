@@ -1,10 +1,6 @@
 # <h1 align="center">GUI-Libra</h1>
 
 
-![GUI-Libra logo](https://raw.githubusercontent.com/GUI-Libra/GUI-Libra/main/images/logo.png)
-
-
-
 
 ### Project Structure
 
